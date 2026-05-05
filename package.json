@@ -1,0 +1,10 @@
+{
+  "name": "video-downloader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple HLS m3u8 downloader for URLs you are authorized to download.",
+  "type": "commonjs",
+  "scripts": {
+    "download": "node downloader.js"
+  }
+}

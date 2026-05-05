@@ -1,0 +1,52 @@
+[Kurs 7/10 | Icerik 56/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\056 - YDS DENEME-2 ÇÖZÜMÜ\Documents\001 - YDS DENEME-2 ÇÖZÜMÜ - Dokuman 1.pdf
+[Kurs 7/10 | Icerik 57/73] 23.DERS (17 MART) ve (node:25776) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 error listeners added to [WriteStream]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(node:25776) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 close listeners added to [WriteStream]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(node:25776) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 finish listeners added to [WriteStream]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(node:25776) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 end listeners added to [WriteStream]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit hataları alıyorum neden bunları düzelt 
+[Kurs 7/10 | Icerik 57/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 57/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\057 - 23.DERS (17 MART)\Documents\001 - 23.pdf
+[Kurs 7/10 | Icerik 58/73] YDS DENEME-3 ÇÖZÜMÜ PART-1
+[Kurs 7/10 | Icerik 58/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 58/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\058 - YDS DENEME-3 ÇÖZÜMÜ PART-1\Documents\001 - YDS DENEME-3 ÇÖZÜMÜ PART-1 - Dokuman 1.pdf
+[Kurs 7/10 | Icerik 59/73] YDS DENEME-3 ÇÖZÜMÜ PART-2
+[Kurs 7/10 | Icerik 59/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 60/73] YDS DENEME-4 ÇÖZÜMÜ PART-1
+[Kurs 7/10 | Icerik 60/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 60/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\060 - YDS DENEME-4 ÇÖZÜMÜ PART-1\Documents\001 - YDS DENEME-4 ÇÖZÜMÜ PART-1 - Dokuman 1.pdf
+[Kurs 7/10 | Icerik 61/73] YDS DENEME-4 ÇÖZÜMÜ PART-2
+[Kurs 7/10 | Icerik 61/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 62/73] YDS DENEME-4 ÇÖZÜMÜ PART-3
+[Kurs 7/10 | Icerik 62/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 63/73] 24.DERS (24 MART)-CÜMLE TAMAMLAMA+BAĞLAÇ+PREPOSITION SORU ÇÖZÜMÜ-
+[Kurs 7/10 | Icerik 63/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 63/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\063 - 24.DERS (24 MART)-CÜMLE TAMAMLAMA+BAĞLAÇ+PREPOSITION SORU ÇÖZÜMÜ-\Documents\001 - 24.pdf
+[Kurs 7/10 | Icerik 64/73] 25.DERS (26 MART)
+[Kurs 7/10 | Icerik 64/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 65/73] YDS DENEME-5 ÇÖZÜMÜ PART-1
+[Kurs 7/10 | Icerik 65/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 65/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\065 - YDS DENEME-5 ÇÖZÜMÜ PART-1\Documents\001 - YDS DENEME-5 ÇÖZÜMÜ PART-1 - Dokuman 1.pdf
+[Kurs 7/10 | Icerik 66/73] YDS DENEME-5 ÇÖZÜMÜ PART-2
+[Kurs 7/10 | Icerik 66/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 67/73] YDS DENEME-5 ÇÖZÜMÜ PART-3
+[Kurs 7/10 | Icerik 67/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 68/73] YDS KAMPI 1.GÜN (30 MART)
+[Kurs 7/10 | Icerik 68/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 68/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\068 - YDS KAMPI 1.GÜN (30 MART)\Documents\001 - YDS KAMPI 1.pdf
+[Kurs 7/10 | Icerik 68/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\068 - YDS KAMPI 1.GÜN (30 MART)\Documents\002 - YDS KAMPI 1.pdf
+[Kurs 7/10 | Icerik 68/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\068 - YDS KAMPI 1.GÜN (30 MART)\Documents\003 - YDS KAMPI 1.pdf
+[Kurs 7/10 | Icerik 68/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\068 - YDS KAMPI 1.GÜN (30 MART)\Documents\004 - YDS KAMPI 1.pdf
+[Kurs 7/10 | Icerik 69/73] YDS KAMPI 1.GÜN - ÖDEV ÇÖZÜMLERİ
+[Kurs 7/10 | Icerik 69/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 70/73] YDS KAMPI 2.GÜN (31 MART)
+[Kurs 7/10 | Icerik 70/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 70/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\070 - YDS KAMPI 2.GÜN (31 MART)\Documents\001 - YDS KAMPI 2.pdf
+[Kurs 7/10 | Icerik 70/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\070 - YDS KAMPI 2.GÜN (31 MART)\Documents\002 - YDS KAMPI 2.pdf
+[Kurs 7/10 | Icerik 71/73] YDS KAMPI 3.GÜN (01 NİSAN)
+[Kurs 7/10 | Icerik 71/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 71/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\071 - YDS KAMPI 3.GÜN (01 NİSAN)\Documents\001 - YDS KAMPI 3.pdf
+[Kurs 7/10 | Icerik 71/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\071 - YDS KAMPI 3.GÜN (01 NİSAN)\Documents\002 - YDS KAMPI 3.pdf
+[Kurs 7/10 | Icerik 72/73] YDS KAMPI 4.GÜN (02 NİSAN)
+[Kurs 7/10 | Icerik 72/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
+[Kurs 7/10 | Icerik 72/73] Dokuman tamamlandi: C:\Users\sekocan\Desktop\video-downloader\downloads\007 - HAKKI HOCA İLE 70 PUAN GARANTİLİ 2026 BAHAR YDS\072 - YDS KAMPI 4.GÜN (02 NİSAN)\Documents\001 - YDS KAMPI 4.pdf
+[Kurs 7/10 | Icerik 73/73] YDS KAMPI 5.GÜN (03 NİSAN)
+[Kurs 7/10 | Icerik 73/73] Video hatasi: Bu playlist sifreli gorunuyor. Sesli/oynatilabilir cikti icin ffmpeg gerekir.
